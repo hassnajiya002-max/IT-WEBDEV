@@ -1,0 +1,52 @@
+body{
+    font-family: Arial;
+    background: #f4f4f4;
+    padding: 20px
+}
+    .title-box{
+        background-color: darkorchid;
+        color: white;
+        text-align: center;
+        padding: 0px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+}
+    {.title-box h1,
+    .title-box h2
+     margin: 0;
+}
+.schedule-title{
+    margin-bottom: 15px;
+}
+.Monday{
+    background: #fef9c3;
+}
+.Tuesday{
+    background: #fff;
+}
+.wednesday{
+    background: color blue;
+}
+.Thursday{
+    background:chartreuse ;
+}
+.Friday{
+    background: #fce7f3;
+}
+.Saturday{
+    background: #dbeafe;
+}
+.Sunday{
+    background: #f3f4;
+
+}
+
+th{
+    background: violet;
+    color: white;
+}
+th, td{
+    border: 0.1px solid white;
+    padding: 10px;
+
+}

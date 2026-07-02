@@ -1,0 +1,54 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+}
+.hero{
+    height: 90vh;
+    background: linear-gradient(
+        rgba(0,0,0,0.7)
+    ),
+    url("images/bg.jpg");
+    background-size: cover;
+    background-position: center;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:30px;  
+}
+.logo{
+    width: 120px;
+}
+.Signin-button{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.get-started{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.features{
+    display: grid;
+    gap: 20px;
+    padding: 20px
+}
+footer{
+    padding: 40px;
+    text-align: center;
+    background: #111;
+}
